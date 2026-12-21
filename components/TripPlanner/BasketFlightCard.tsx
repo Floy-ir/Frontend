@@ -8,6 +8,7 @@ import React from "react"
 import type { BasketFlightItem } from "@/app/types/basket"
 import { Button } from "@/components/elements/Button/Button"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 type BasketFlightCardProps = {
   item: BasketFlightItem
@@ -61,7 +62,12 @@ export function BasketFlightCard({ item, onRemove, onRedirect }: BasketFlightCar
         {/* Airline Logo and Name */}
         <div className="flex flex-col items-center justify-center gap-2">
           <div className="border-Gray-N200 relative size-9 overflow-hidden rounded-full border">
-            <Image src={item.airline.logo} alt={`${item.airline.name} logo`} fill className="object-contain" />
+            <Image
+              src={publicAssetPath(item.airline.logo)}
+              alt={`${item.airline.name} logo`}
+              fill
+              className="object-contain"
+            />
           </div>
           <div className="text-Gray-N600 font-anjoman-max text-[11px] leading-none font-semibold">
             {item.airline.name}
@@ -98,7 +104,7 @@ export function BasketFlightCard({ item, onRemove, onRedirect }: BasketFlightCar
             <div className="outline-Gray-N200 size-6 overflow-hidden rounded-full bg-white outline-1 outline-offset-[-1px]">
               {item.price.agencyLogo && (
                 <Image
-                  src={item.price.agencyLogo}
+                  src={publicAssetPath(item.price.agencyLogo)}
                   alt={`${item.price.agency} logo`}
                   width={24}
                   height={24}

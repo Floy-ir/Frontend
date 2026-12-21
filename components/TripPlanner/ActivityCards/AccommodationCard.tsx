@@ -7,6 +7,7 @@ import React, { useEffect, useState } from "react"
 import type { Accommodation } from "@/app/types/trip"
 import { Dialog, DialogClose, DialogContent, DialogTitle } from "@/components/ui/dialog"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 type AccommodationCardProps = {
   activity: Accommodation
@@ -60,7 +61,7 @@ export const AccommodationCard = React.memo(function AccommodationCard({ activit
         {/* Image */}
         <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-lg bg-gray-100">
           {activity.image ? (
-            <Image src={activity.image} alt={activity.name} fill className="object-cover" />
+            <Image src={publicAssetPath(activity.image)} alt={activity.name} fill className="object-cover" />
           ) : (
             <div className="flex h-full w-full items-center justify-center bg-gradient-to-br from-blue-100 to-blue-200">
               <Hotel className="h-10 w-10 text-blue-400" aria-hidden="true" />
@@ -114,7 +115,7 @@ export const AccommodationCard = React.memo(function AccommodationCard({ activit
                       aria-label={`نمایش تصویر ${index + 1} از ${activity.name}`}
                     >
                       <Image
-                        src={imageUrl}
+                        src={publicAssetPath(imageUrl)}
                         alt={`${activity.name} - تصویر ${index + 1}`}
                         fill
                         className="object-cover"
@@ -162,7 +163,7 @@ export const AccommodationCard = React.memo(function AccommodationCard({ activit
               {/* Image Display */}
               <div className="relative h-[80vh] w-full">
                 <Image
-                  src={selectedImageUrl}
+                  src={publicAssetPath(selectedImageUrl)}
                   alt={`${activity.name} - تصویر ${selectedImageIndex + 1}`}
                   fill
                   className="object-contain"

@@ -8,6 +8,7 @@ import dude from "@/public/images/flash-circle-outline.svg"
 import { clarityTasks, trackClarityEvent } from "@/utils/clarity"
 import { isRunningInMiniApp, openMiniAppExternalLink } from "@/utils/miniapp"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 type dude = {
   adult_price: number
@@ -132,7 +133,7 @@ export default function TicketCard({ websites }: { websites: dude[] }) {
                       <div className="outline-Gray-N200 flex h-6 w-6 items-center justify-center overflow-hidden rounded-full bg-white outline-[1.2px] outline-offset-[-1.2px]">
                         <Image
                           alt={website.detail.name_fa}
-                          src={website.detail.image ?? dude.src}
+                          src={publicAssetPath(website.detail.image ?? dude.src)}
                           width={24}
                           height={24}
                           className="rounded-full object-cover"

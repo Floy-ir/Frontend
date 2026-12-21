@@ -11,6 +11,7 @@ import ComparisonDialog from "@/components/FlightsPage/comparisonPage/page"
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar"
 import { clarityTasks, recordSellerRedirect, trackClarityEvent as trackClarity } from "@/utils/clarity"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 const clarityElementTags = {
   buy: "flight-card-buy-button",
@@ -233,7 +234,7 @@ const PriceInfo = ({ price }: { price: FlightCardProps["price"] }) => (
         <div className="outline-Gray-N200 size-6 overflow-hidden rounded-[48px] bg-white outline-1 outline-offset-[-1px]">
           {price.agencyLogo && (
             <Image
-              src={price.agencyLogo}
+              src={publicAssetPath(price.agencyLogo)}
               alt={`${price.agency} logo`}
               width={24}
               height={24}
@@ -302,7 +303,7 @@ const FlightDetailsSection = ({
         {/* Airline logo and name */}
         <div className="inline-flex flex-col items-center justify-center gap-2">
           <div className="border-Gray-N200 relative size-9 overflow-hidden rounded-[48px] border">
-            <Image src={airline.logo} alt={`${airline.name} logo`} fill className="object-contain" />
+            <Image src={publicAssetPath(airline.logo)} alt={`${airline.name} logo`} fill className="object-contain" />
           </div>
           <div className={`text-Gray-N600 justify-start text-right ${textStyles.medium} ${textStyles.semibold}`}>
             {airline.name}
@@ -318,7 +319,12 @@ const FlightDetailsSection = ({
         {/* Airline logo and name */}
         <div className="inline-flex flex-col items-center justify-center gap-2">
           <div className="border-Gray-N200 relative size-11 overflow-hidden rounded-[48px] border">
-            <Image src={airline.logo} alt={`${airline.name} logo`} fill className="rounded-[50px] object-contain" />
+            <Image
+              src={publicAssetPath(airline.logo)}
+              alt={`${airline.name} logo`}
+              fill
+              className="rounded-[50px] object-contain"
+            />
           </div>
           <div className={`text-Gray-N600 justify-start text-right text-[13px] ${textStyles.semibold}`}>
             {airline.name}
@@ -519,7 +525,12 @@ export function FlightCard({
             {/* Airline logo and name */}
             <div data-layer="Frame 1000002402" className="inline-flex flex-col items-center justify-center gap-2">
               <div className="border-Gray-N200 relative size-9 overflow-hidden rounded-[48px] border">
-                <Image src={airline.logo} alt={`${airline.name} logo`} fill className="object-contain" />
+                <Image
+                  src={publicAssetPath(airline.logo)}
+                  alt={`${airline.name} logo`}
+                  fill
+                  className="object-contain"
+                />
               </div>
               <div className="text-Gray-N600 justify-start text-right text-[12px] leading-none font-semibold">
                 {airline.name}
@@ -582,7 +593,7 @@ export function FlightCard({
                     <div className="outline-Gray-N200 flex size-8 items-center justify-center overflow-hidden rounded-[48px] bg-white outline-1 outline-offset-[-1px]">
                       {price.agencyLogo && (
                         <Image
-                          src={price.agencyLogo}
+                          src={publicAssetPath(price.agencyLogo)}
                           alt={`${price.agency} logo`}
                           width={32}
                           height={32}

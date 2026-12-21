@@ -8,6 +8,7 @@ import { HeroSection } from "@/components/LandingPage/HeroSection/HeroSection"
 import PopularCities from "@/components/LandingPage/PopularCities"
 // import Suggestions from "@/components/LandingPage/suggestions"
 import Questions from "@/components/LandingPage/Questions"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 import img from "../public/images/Underline_06.svg"
 
 export const metadata: Metadata = {
@@ -35,7 +36,7 @@ export default function Web() {
       <div className="rounded-oval-mobile absolute inset-0 -z-10 h-[720px] max-h-[775px] w-full overflow-hidden sm:h-[720px] md:h-[760px] lg:h-[478px]">
         {/* Main image container */}
         <Image
-          src="/images/landing2.webp"
+          src={publicAssetPath("/images/landing2.webp")}
           alt="Hero Background"
           fill
           className="object-cover object-center"

@@ -11,6 +11,7 @@ import { twMerge } from "tailwind-merge"
 import type { Transportation } from "@/app/types/trip"
 import { Button } from "@/components/elements/Button/Button"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 // Card wrapper styles with variants
 const flightCardVariants = cva(
@@ -124,7 +125,7 @@ const PriceInfo = ({
         {price.agencyLogo && (
           <div className="outline-Gray-N200 md-lg:size-6 size-4 overflow-hidden rounded-[48px] bg-white outline-1 outline-offset-[-1px] lg:size-6">
             <Image
-              src={price.agencyLogo}
+              src={publicAssetPath(price.agencyLogo)}
               alt={`${price.agency} logo`}
               width={24}
               height={24}
@@ -253,7 +254,12 @@ export function TransportationCard({
             <div data-layer="Frame 1000002402" className="inline-flex flex-col items-center justify-center gap-2">
               <div className="border-Gray-N200 relative size-9 overflow-hidden rounded-[48px] border">
                 {flight.airlineLogo ? (
-                  <Image src={flight.airlineLogo} alt={`${flight.airline} logo`} fill className="object-contain" />
+                  <Image
+                    src={publicAssetPath(flight.airlineLogo)}
+                    alt={`${flight.airline} logo`}
+                    fill
+                    className="object-contain"
+                  />
                 ) : (
                   <div className="flex h-full w-full items-center justify-center bg-gray-100 text-xs text-gray-400">
                     {flight.airline.slice(0, 2)}
@@ -319,7 +325,7 @@ export function TransportationCard({
                     {priceWithLabel.agencyLogo && (
                       <div className="outline-Gray-N200 flex size-8 items-center justify-center overflow-hidden rounded-[48px] bg-white outline-1 outline-offset-[-1px]">
                         <Image
-                          src={priceWithLabel.agencyLogo}
+                          src={publicAssetPath(priceWithLabel.agencyLogo)}
                           alt={`${priceWithLabel.agency} logo`}
                           width={32}
                           height={32}
@@ -382,7 +388,7 @@ export function TransportationCard({
               <div className="border-Gray-N200 relative size-10 overflow-hidden rounded-[48px] border lg:size-10 xl:size-11 2xl:size-11">
                 {flight.airlineLogo ? (
                   <Image
-                    src={flight.airlineLogo}
+                    src={publicAssetPath(flight.airlineLogo)}
                     alt={`${flight.airline} logo`}
                     fill
                     className="rounded-[50px] object-contain"

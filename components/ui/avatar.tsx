@@ -2,6 +2,7 @@ import Image, { type ImageProps } from "next/image"
 import * as React from "react"
 
 import { cn } from "@/lib/utils"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 type AvatarProps = React.HTMLAttributes<HTMLDivElement>
 
@@ -22,13 +23,14 @@ Avatar.displayName = "Avatar"
 
 type AvatarImageProps = Omit<ImageProps, "width" | "height">
 
-const AvatarImage = ({ className, alt, ...props }: AvatarImageProps) => {
+const AvatarImage = ({ className, alt, src, ...props }: AvatarImageProps) => {
   return (
     <Image
       alt={alt ?? ""}
       width={40}
       height={40}
       className={cn("aspect-square h-full w-full object-cover", className)}
+      src={typeof src === "string" ? publicAssetPath(src) : src}
       {...props}
     />
   )

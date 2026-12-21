@@ -6,6 +6,7 @@ import { ClarityAnalytics } from "@/components/analytics/ClarityAnalytics"
 import { ActiveMenuProvider } from "@/components/layout/ActiveMenuProvider/ActiveMenuProvider"
 import Footer from "@/components/layout/Footer/Footer"
 import MiniAppRuntime from "@/components/miniapp/MiniAppRuntime/MiniAppRuntime"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 import { anjomanMaxVF } from "../lib/fonts"
 
 const GA_MEASUREMENT_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID
@@ -17,15 +18,19 @@ export const metadata: Metadata = {
   description: "فلوی | موتور جستجوی بلیط هواپیما و رزرو اقامتگاه",
   icons: {
     icon: [
-      { url: "/favicon/favicon.ico" },
-      { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
-      { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: publicAssetPath("/favicon/favicon.ico") },
+      { url: publicAssetPath("/favicon/favicon-16x16.png"), sizes: "16x16", type: "image/png" },
+      { url: publicAssetPath("/favicon/favicon-32x32.png"), sizes: "32x32", type: "image/png" },
     ],
-    apple: [{ url: "/favicon/apple-touch-icon.png" }],
+    apple: [{ url: publicAssetPath("/favicon/apple-touch-icon.png") }],
     other: [
-      { url: "/favicon/android-chrome-192x192.png", sizes: "192x192", type: "image/png" },
-      { url: "/favicon/android-chrome-512x512.png", sizes: "512x512", type: "image/png" },
-      { url: "/favicon/dark-favicon.png", media: "(prefers-color-scheme: dark)", type: "image/x-icon" },
+      { url: publicAssetPath("/favicon/android-chrome-192x192.png"), sizes: "192x192", type: "image/png" },
+      { url: publicAssetPath("/favicon/android-chrome-512x512.png"), sizes: "512x512", type: "image/png" },
+      {
+        url: publicAssetPath("/favicon/dark-favicon.png"),
+        media: "(prefers-color-scheme: dark)",
+        type: "image/x-icon",
+      },
     ],
   },
 }

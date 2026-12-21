@@ -1,4 +1,6 @@
 import Image from "next/image"
+import { publicAssetPath } from "@/utils/publicAssetPath"
+
 export default function Companies() {
   return (
     <div className="my-4 w-full overflow-x-auto md:my-6 lg:flex lg:items-center lg:justify-center">
@@ -8,7 +10,7 @@ export default function Companies() {
             {/* <div className="flex flex-1 flex-col items-start justify-start gap-2 h-4"> */}
             <Image
               className="h-7 object-contain sm:h-9"
-              src="/images/alibaba.png"
+              src={publicAssetPath("/images/alibaba.png")}
               alt="Alibaba"
               width={100}
               height={36}
@@ -18,7 +20,7 @@ export default function Companies() {
             {/* <div className="flex flex-1 flex-col items-start justify-start gap-2 h-4"> */}
             <Image
               className="h-7 object-contain sm:h-9"
-              src="/images/MrBilit.png"
+              src={publicAssetPath("/images/MrBilit.png")}
               alt="safarmarket"
               width={100}
               height={36}
@@ -28,7 +30,7 @@ export default function Companies() {
             {/* <div className="flex flex-1 flex-col items-start justify-start gap-2 h-4"> */}
             <Image
               className="h-7 object-contain sm:h-9"
-              src="/images/flightio.png"
+              src={publicAssetPath("/images/flightio.png")}
               alt="Flightio"
               width={100}
               height={36}
@@ -38,7 +40,7 @@ export default function Companies() {
             {/* <div className="flex flex-1 flex-col items-start justify-start gap-2 h-4"> */}
             <Image
               className="h-7 object-contain sm:h-9"
-              src="/images/flytoday.png"
+              src={publicAssetPath("/images/flytoday.png")}
               alt="Felanito"
               width={100}
               height={36}
@@ -48,7 +50,7 @@ export default function Companies() {
             {/* <div className="flex flex-1 flex-col items-start justify-start gap-2 h-4"> */}
             <Image
               className="h-7 object-contain sm:h-9"
-              src="/images/snapptrip.png"
+              src={publicAssetPath("/images/snapptrip.png")}
               alt="SnappTrip"
               width={100}
               height={36}

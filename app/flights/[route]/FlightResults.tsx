@@ -30,6 +30,7 @@ import { apiFetch } from "@/services/api/index"
 import { clarityTasks, trackClarityEvent } from "@/utils/clarity"
 import { formatDate } from "@/utils/dateUtils"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 import { FlightResultsList } from "./FlightResultsList"
 // Extend the FilterDrawerContentProps to include priceRangeBounds
 interface FilterDrawerContentProps {
@@ -2025,7 +2026,7 @@ const FilterCheckbox: React.FC<FilterCheckboxProps> = ({ label, checked, onChang
     {logo && (
       <div className="flex items-center justify-start gap-2 self-stretch">
         <div className="border-Gray-N200 size-8 overflow-hidden rounded-[48px] border p-2">
-          <Image src={logo} alt={label} width={32} height={32} className="object-contain" />
+          <Image src={publicAssetPath(logo)} alt={label} width={32} height={32} className="object-contain" />
         </div>
       </div>
     )}

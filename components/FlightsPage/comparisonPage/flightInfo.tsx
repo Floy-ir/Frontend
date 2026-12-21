@@ -3,6 +3,7 @@ import Image from "next/image"
 import { useEffect, useRef, useState } from "react"
 import { Button } from "@/components/elements/Button/Button"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 export default function TicketCard({
   departureTime,
@@ -106,7 +107,7 @@ export default function TicketCard({
               </div>
               {/* image */}
               <div className="flex w-45 items-center justify-center gap-1.5 md:w-90 lg:w-45">
-                <Image alt="airline" width={196} height={6} src={"/images/airplane.png"} />
+                <Image alt="airline" width={196} height={6} src={publicAssetPath("/images/airplane.png")} />
               </div>
             </div>
 

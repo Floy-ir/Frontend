@@ -6,6 +6,7 @@ import React, { useState } from "react"
 import { Airline, Website } from "@/app/types/flight"
 import { FancySlider } from "@/components/ui/fancy-slider"
 import { englishToFarsiNumber } from "@/utils/numbers"
+import { publicAssetPath } from "@/utils/publicAssetPath"
 
 // Filter section with expandable header
 const FilterSection = ({
@@ -96,7 +97,7 @@ const FilterCheckbox = ({
     {logo && (
       <div className="flex items-center justify-start gap-2 self-stretch">
         <div className="border-Gray-N200 size-8 overflow-hidden rounded-full border">
-          <Image src={logo} alt={label} width={32} height={32} className="rounded-full object-cover" />
+          <Image src={publicAssetPath(logo)} alt={label} width={32} height={32} className="rounded-full object-cover" />
         </div>
       </div>
     )}
