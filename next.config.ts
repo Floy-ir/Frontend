@@ -5,6 +5,7 @@ import { env } from "./env.mjs"
 
 const config: NextConfig = {
   output: "export",
+  basePath: process.env.NEXT_BASE_PATH ?? "",
   trailingSlash: true,
   reactStrictMode: true,
   logging: {
