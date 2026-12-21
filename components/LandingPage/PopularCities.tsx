@@ -88,7 +88,11 @@ function CityCard({
 
   const handleClick = () => {
     if (origin && destination && departingDate) {
-      router.push(`/flights/${origin}-${destination}?adult=1&child=0&infant=0&departing=${departingDate}&sort=cheapest`)
+      window.scrollTo({ top: 0, behavior: "smooth" })
+      router.push(
+        `/flights/${origin}-${destination}?adult=1&child=0&infant=0&departing=${departingDate}&sort=cheapest`,
+        { scroll: false }
+      )
     }
   }
 

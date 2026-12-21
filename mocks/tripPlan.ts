@@ -26,12 +26,12 @@ export const mockMashhadTrip: TripPlan = {
           departureTime: "۸:۳۰ صبح",
           recommendedFlight: {
             airline: "ایران ایر",
-            airlineLogo: "https://cdn.alibaba.ir/h2/desktop/assets/images/airlines/W5-3f6c6303.svg",
+            airlineLogo: "/images/airline.jpg",
             price: {
               amount: 2800000,
               formattedAmount: "2,800,000",
               agency: "علی‌بابا",
-              agencyLogo: "https://cdn.alibaba.ir/h2/desktop/assets/images/safarmarket/alibaba-01e161d1.svg",
+              agencyLogo: "/images/alibaba-icon.png",
               label: "ارزان‌ترین",
             },
             departureTime: "۸:۳۰",
@@ -218,12 +218,12 @@ export const mockMashhadTrip: TripPlan = {
           departureTime: "۸:۰۰ شب",
           recommendedFlight: {
             airline: "کیش ایر",
-            airlineLogo: "https://cdn.alibaba.ir/h2/desktop/assets/images/airlines/Y9-11a2fb8a.svg",
+            airlineLogo: "/images/airline.jpg",
             price: {
               amount: 2650000,
               formattedAmount: "2,650,000",
               agency: "فلای تودی",
-              agencyLogo: "https://www.flytoday.ir/images/logo.svg",
+              agencyLogo: "/images/alibaba-icon.png",
               label: "ارزان‌ترین",
             },
             departureTime: "۲۰:۰۰",

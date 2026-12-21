@@ -107,6 +107,12 @@ Easily deploy your Next.js app with [Vercel](https://vercel.com/new?utm_medium=d
 
 [![Vercel](https://vercel.com/button)](https://vercel.com/new/git/external?repository-url=https://github.com/Blazity/next-enterprise)
 
+### GitHub Pages
+
+The `Deploy to GitHub Pages` workflow builds the app as a static export and deploys it when changes are pushed to `main`. In the repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions**. The resulting site is available at `https://mahyacheraghii.github.io/`.
+
+Flight result routes are generated for every distinct pair of city codes found in `mocks/cities.ts`; other dynamic routes and server-side Next.js features are not supported by GitHub Pages.
+
 ## 📃 Scripts Overview
 
 The following scripts are available in the `package.json`:

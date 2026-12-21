@@ -5,7 +5,7 @@ import { useState } from "react"
 
 import { Button } from "@/components/elements/Button/Button"
 import { FlightCard } from "@/components/FlightsPage/FlightCard/flight-card"
-import { getMockFlights, type MockFlightData } from "@/services/mockFlightData"
+import { getMockFlights, type MockFlightData } from "@/mocks/tripFlights"
 import { englishToFarsiNumber } from "@/utils/numbers"
 
 type FlightListProps = {

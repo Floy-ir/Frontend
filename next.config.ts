@@ -4,6 +4,8 @@ import { type NextConfig } from "next"
 import { env } from "./env.mjs"
 
 const config: NextConfig = {
+  output: "export",
+  trailingSlash: true,
   reactStrictMode: true,
   logging: {
     fetches: {
@@ -11,6 +13,7 @@ const config: NextConfig = {
     },
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       {
         protocol: "https",
@@ -34,12 +37,6 @@ const config: NextConfig = {
       },
     ],
   },
-  rewrites: async () => [
-    { source: "/healthz", destination: "/api/health" },
-    { source: "/api/healthz", destination: "/api/health" },
-    { source: "/health", destination: "/api/health" },
-    { source: "/ping", destination: "/api/health" },
-  ],
 }
 
 export default env.ANALYZE ? withBundleAnalyzer({ enabled: env.ANALYZE })(config) : config

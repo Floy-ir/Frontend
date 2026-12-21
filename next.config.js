@@ -2,6 +2,8 @@ const withBundleAnalyzer = require("@next/bundle-analyzer")
 
 /** @type {import('next').NextConfig} */
 const config = {
+  output: "export",
+  trailingSlash: true,
   reactStrictMode: true,
   logging: {
     fetches: {
@@ -9,17 +11,12 @@ const config = {
     },
   },
   images: {
+    unoptimized: true,
     remotePatterns: [
       { protocol: "https", hostname: "cdn.floy.ir", pathname: "/**" },
       { protocol: "https", hostname: "commons.wikimedia.org", pathname: "/**" },
     ],
   },
-  rewrites: async () => [
-    { source: "/healthz", destination: "/api/health" },
-    { source: "/api/healthz", destination: "/api/health" },
-    { source: "/health", destination: "/api/health" },
-    { source: "/ping", destination: "/api/health" },
-  ],
 }
 
 module.exports = async () => {

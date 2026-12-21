@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from "react"
 
 import type { BasketFlightItem } from "@/app/types/basket"
 import type { Transportation, TripPlan } from "@/app/types/trip"
-import type { MockFlightData } from "@/services/mockFlightData"
+import type { MockFlightData } from "@/mocks/tripFlights"
 import { englishToFarsiNumber } from "@/utils/numbers"
 
 import { Breadcrumb } from "./Breadcrumb"

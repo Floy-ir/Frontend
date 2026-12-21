@@ -36,7 +36,7 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="fa" dir="rtl" suppressHydrationWarning>
+    <html lang="fa" dir="rtl" className="scroll-smooth" suppressHydrationWarning>
       <head>
         {/* Google Analytics */}
         {GA_MEASUREMENT_ID && (

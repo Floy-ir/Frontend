@@ -23,7 +23,7 @@ import React, { useEffect, useState } from "react"
 import { MobileTabs } from "@/components/TripPlanner/MobileTabs"
 import { TripPlannerPanel } from "@/components/TripPlanner/TripPlannerPanel"
 
-import { mockMashhadTrip } from "./mockTripData"
+import { mockMashhadTrip } from "@/mocks/tripPlan"
 
 export default function FullChatDemo() {
   const [messages, setMessages] = useState<MessageModel[]>([])
