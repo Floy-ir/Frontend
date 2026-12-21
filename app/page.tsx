@@ -18,12 +18,12 @@ export const metadata: Metadata = {
   },
 
   openGraph: {
-    url: "https://flow.ir/",
+    url: "https://floy.ir/",
     images: [
       {
         width: 1200,
         height: 630,
-        url: "https://flow.ir/images/landing2.webp",
+        url: "/images/landing2.webp",
       },
     ],
   },

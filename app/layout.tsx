@@ -14,6 +14,7 @@ const CLARITY_PROJECT_ID = process.env.NEXT_PUBLIC_CLARITY_PROJECT_ID
 
 // Define metadata
 export const metadata: Metadata = {
+  metadataBase: new URL("https://floy.ir"),
   title: "فلوی | موتور جستجوی بلیط هواپیما و رزرو اقامتگاه",
   description: "فلوی | موتور جستجوی بلیط هواپیما و رزرو اقامتگاه",
   icons: {
